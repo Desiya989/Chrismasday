@@ -62,7 +62,7 @@ function dot(x,y,r,col){g.fillStyle=col;g.beginPath();g.arc(x,y,Math.max(0,r),0,
 function glow(x,y,r,col){const k=g.createRadialGradient(x,y,0,x,y,r);k.addColorStop(0,col);k.addColorStop(1,'transparent');g.fillStyle=k;g.fillRect(x-r,y-r,r*2,r*2)}
 function sky(k){for(const s of bg){g.globalAlpha=.25+s.d*.6;dot(W/2+s.x*W*.6+mx*s.d*k,H/2+s.y*H*.6+my*s.d*k,s.d*1.4,'#cfd8ff')}g.globalAlpha=1}
 
-const defaultPhoto='file:///C:/Users/USER/OneDrive/รูปภาพ/Screenshots/Screenshot%202026-12-25%20170300.png';
+const defaultPhoto='Screenshot%202026-12-25%20170300.png';
 let opened=0,hov=-1,anchor=null,photo=defaultPhoto;try{photo=localStorage.getItem('kimPhoto')||defaultPhoto}catch(e){}
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const land=[[-100,48,24],[-115,62,16],[-90,17,8],[-60,-8,20],[-65,-33,12],[-42,73,11],[18,8,26],[25,-18,16],[10,48,12],[45,27,14],[60,55,26],[100,55,28],[95,32,20],[79,21,11],[102,15,9],[115,-2,7],[134,-25,17],[0,-90,22]];
@@ -172,11 +172,11 @@ const LETTER=[
 ];
 let gs=0,spin0=0,gt=0,read=false;
 const defaultFrames=[
- 'file:///C:/Users/USER/Downloads/S__10403844_0.jpg',
- 'file:///C:/Users/USER/Downloads/S__10403845_0.jpg',
- 'file:///C:/Users/USER/Downloads/S__10403846_0.jpg',
- 'file:///C:/Users/USER/Downloads/S__10403847_0.jpg',
- 'file:///C:/Users/USER/Downloads/S__10403848_0.jpg'
+ 'S__10412036_0.jpg',
+ 'S__10412037_0.jpg',
+ 'S__10412038_0.jpg',
+ 'S__10412039_0.jpg',
+ 'S__10412040_0.jpg'
 ];
 const pics=[0,1,2,3,4].map(i=>{const m=new Image();try{m.src=localStorage.getItem('kimFrame'+i)||defaultFrames[i]}catch(e){m.src=defaultFrames[i]}return m});
 const frames=[[-275,-215,95,115],[-160,-235,95,75],[-45,-230,100,125],[75,-235,85,75],[180,-215,90,110]];
